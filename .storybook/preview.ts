@@ -1,6 +1,6 @@
-import addonA11y from "@storybook/addon-a11y";
-import addonDocs from "@storybook/addon-docs";
-import { definePreview } from "@storybook/nextjs-vite";
+import addonA11y from '@storybook/addon-a11y'
+import addonDocs from '@storybook/addon-docs'
+import { definePreview } from '@storybook/nextjs-vite'
 
 export default definePreview({
   parameters: {
@@ -19,5 +19,5 @@ export default definePreview({
     },
   },
 
-  addons: [addonDocs(), addonA11y()]
-});
+  addons: [addonDocs(), addonA11y()],
+})
