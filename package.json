@@ -6,7 +6,7 @@
     "dev": "storybook dev -p 6007",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "tests:lint": "eslint ./ --fix",
     "prettify": "prettier --write .",
     "build-storybook": "storybook build"
   },
@@ -36,14 +36,5 @@
     "tailwindcss": "^4",
     "typescript": "^5",
     "vitest": "^4.0.13"
-  },
-  "imports": {
-    "#*": [
-      "./*",
-      "./*.ts",
-      "./*.tsx",
-      "./*.js",
-      "./*.jsx"
-    ]
   }
 }
